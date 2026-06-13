@@ -1,0 +1,13 @@
+{
+    "name": "clinic/appointment-portal",
+    "version": "1.0.0",
+    "description": "Mini Clinic Appointment Portal - Secure Forms & Session",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Support/helpers.php"
+        ]
+    }
+}
